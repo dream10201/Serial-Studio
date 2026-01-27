@@ -1,8 +1,7 @@
 name: Build GPL Version
 
 on:
-  push:
-  pull_request:
+  workflow_dispatch: 
 
 env:
   QT_VERSION: 6.9.3
@@ -42,7 +41,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: linux_gcc_64
-        modules: qtgraphs
+        modules: qtgraphs qtquick3d
         cache: true
 
     - name: Configure
@@ -79,7 +78,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: win64_msvc2022_64
-        modules: qtgraphs
+        modules: qtgraphs qtquick3d
         cache: true
 
     - name: Configure
