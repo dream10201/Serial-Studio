@@ -41,7 +41,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: linux_gcc_64
-        modules: qtgraphs qtquick3d
+        modules: qtgraphs qtquick3d qtshadertools
         cache: true
 
     - name: Configure
@@ -78,7 +78,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: win64_msvc2022_64
-        modules: qtgraphs qtquick3d
+        modules: qtgraphs qtquick3d qtshadertools
         cache: true
 
     - name: Configure
