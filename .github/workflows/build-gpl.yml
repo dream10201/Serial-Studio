@@ -42,6 +42,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: linux_gcc_64
+        modules: qtgraphs
         cache: true
 
     - name: Configure
@@ -78,6 +79,7 @@ jobs:
       with:
         version: ${{ env.QT_VERSION }}
         arch: win64_msvc2022_64
+        modules: qtgraphs
         cache: true
 
     - name: Configure
